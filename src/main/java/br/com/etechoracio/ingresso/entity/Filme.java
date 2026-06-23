@@ -55,5 +55,4 @@ public class Filme {
     @Enumerated(EnumType.STRING)
     @Column(name = "CHK_EM_CARTAZ")
     private SimNaoEnum emCartaz;
-
 }
